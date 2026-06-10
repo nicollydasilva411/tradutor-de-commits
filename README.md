@@ -17,6 +17,7 @@ CREATE TABLE Professores (
     escola_id INTEGER,
     FOREIGN KEY (escola_id) REFERENCES escola(id)
     
+    
 );
 
 -- Tabela alunos (ligada à escola)
