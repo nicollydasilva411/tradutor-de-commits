@@ -13,7 +13,7 @@ CREATE TABLE Professores (
     id INTEGER PRIMARY KEY,
     nome TEXT,
     disciplina TEXT,
-    salario REAL,
+    salario REAL, 
     escola_id INTEGER,
     FOREIGN KEY (escola_id) REFERENCES escola(id)
     
